@@ -1,4 +1,4 @@
-As we add new modules and our userbase expands, the chancey of new bugs arising and being present increase so we incentivize you to reach out to us if you find out any errors, bugs or suggestions on how we could possibly improve the quality of life for Simplified Tools.
+As we add new modules and our userbase expands, the chances of new bugs arising and being present increase so we incentivize you to reach out to us if you find out any errors, bugs or suggestions on how we could possibly improve the quality of life for Simplified Tools.
 
 # Current issues
 
