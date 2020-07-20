@@ -1,1 +1,1 @@
-# With <3 By Simplified Hype
+# With <3 By Simplified Hype | v0.0.82
