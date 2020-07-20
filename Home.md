@@ -1,6 +1,6 @@
 Simplified Tools is a unique and incredibly modular toolbox which allows users to run various tasks to improve the quality of life and prepare for the upcoming drops through modules like Queues, Sniper and One Clicks.
 
-Details about the Landing Page can be found here.
+Details about the Landing Page can be found [_**here**_](https://github.com/Simplified-Hype-LLC/SimplifiedTools-Client-Releases-win/wiki/Landing-Page).
 
 We love feedback! Any issues and suggestions can be reported and sent in the Simplifed Hype Discord server under Simplified Tools section.
 
