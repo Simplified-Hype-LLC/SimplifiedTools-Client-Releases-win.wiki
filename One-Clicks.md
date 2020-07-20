@@ -14,7 +14,7 @@ The password to the account that will be used for activity.
 
 ### **Proxy**
 
-If you are running a ton of accounts, this can be regarded as suspicious activity since the origin of all the activity stems from one IP address. In order to prevent that, we have to mask what we are doing with a proxy and make the origin appear in a different place, region or even country. This is not needed and if you do intend on using proxies for this, be careful as generating activity includes watching random videos on YouTube up to an hour in total.
+If you are running a ton of accounts, this can be flagged as suspicious activity since the origin of all the activity stems from one IP address. In order to prevent that, we have to mask what we are doing with a proxy and make the origin appear in a different place, region or even country. This is not needed and if you do intend on using proxies for this, be careful as generating activity includes watching random videos on YouTube up to an hour in total.
 
 ### **Actions**
 
