@@ -8,3 +8,4 @@ As we add new modules and our userbase expands, the chancey of new bugs arising 
 
 # Resolved issues
 
+There are currently no resolved issues.
