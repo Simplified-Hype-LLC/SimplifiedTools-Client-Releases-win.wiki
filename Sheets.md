@@ -10,13 +10,13 @@ Under the white separator line, you are greeted with the main buttons that allow
 
 By clicking on Show Sold, you filter your current items to see what you have already earned money from and what is still pending.
 
-**Adding a new item**
+###  **Adding a new item**
 
 By clicking on the plus sign mentioned in Layout, a modal will be opened up that will allow you to search the product on StockX and automatically fetch current prices for the size, with calculated fees & profits for you to see.
 
 ![](https://i.gyazo.com/56b5044283604afd09506d74f915b20f.png)
 
-**Settings**
+### **Settings**
 
 We have created Settings so our users can fully customize their Sales tracker the way they prefer to search and where they currently stand with StockX regarding fees. Since we value our customers and respect their privacy, we understand they want to delete their server data. The option for that is there and instantly deletes data on the server related to the user who issued this.
 
