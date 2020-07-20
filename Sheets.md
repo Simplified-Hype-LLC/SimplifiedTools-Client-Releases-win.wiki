@@ -1,6 +1,6 @@
 Sheets is one of the most powerful and useful modules so far due to it's scalability, direct connection to the StockX database and simplicity.
 
-**Layout**
+## **Layout**
 
 ![](https://i.gyazo.com/818fed7d6b67d02cbc70435af9da1bde.png)
 
