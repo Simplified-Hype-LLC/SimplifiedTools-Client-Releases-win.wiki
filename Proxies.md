@@ -1,4 +1,4 @@
-This module connects directly to Simplified Proxies which allows for an easy proxy generation inside of the application without the need to visit the website.
+This module connects directly to Simplified Proxies which allows for an easy proxy generation inside the application which eliminates the need to visit the website in order to get proxies for the next hyped drop!
 
 The proxy generator offers a ton of settings and allows for different proxy structures to be returned.
 
