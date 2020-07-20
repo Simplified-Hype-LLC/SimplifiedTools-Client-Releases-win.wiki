@@ -4,9 +4,14 @@ Simplified Queues is a mainstay of the Simplified Hype community but has been re
 
 ### **Main window**
 
-The task action bar contains actions to affect all tasks in Queues. From left to right the actions are: Add ( used to add new tasks using profiles created from the profile window ), Start ( used to start all tasks at once ), Stop ( used to stop all tasks at once), Delete ( used to delete all tasks at once). 
+The task action bar contains actions to affect all tasks in Queues. From left to right the actions are: 
 
-New to this version of Queues is access to Simplified Proxies. If you are eligible you will see a green connected message at the bottom right-hand corner of the screen with a Simplified Proxies logo.
+- Add | used to add new tasks using profiles created from the profile window
+- Start | used to start all tasks at once 
+- Stop | used to stop all tasks at once
+- Delete | used to delete all tasks at once)
+
+The newest addition to Queues is the access to Simplified Proxies. If you are eligible you will see a green connected message at the bottom right-hand corner of the screen with a Simplified Proxies logo.
 
 ### **Profiles**
 
@@ -22,7 +27,7 @@ To create a new one, you simply click ‘New Profile’ which will open the show
 
 ![](https://i.gyazo.com/493274d45e81884938c71b6aa09df80c.png)
 
-The proxies window is very simple yet powerful, to add proxies to your proxy pool, simply paste them here, and click set proxies. This will reset the proxies to the contents of the proxy text area, if you want to add more, simply paste them under your current proxies.
+The proxies window is very simple yet powerful. To add proxies to your proxy pool, simply paste them here and click set proxies. This will reset the proxies to the contents of the proxy text area and if you want to add more, simply paste them under your current proxies.
 
 
 
