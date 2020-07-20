@@ -8,4 +8,8 @@ We have created a Known Issues page in the wiki to let our users know that we ar
 
 The tool consists of the following modules:
 
-Queues Proxies Sheets Sniper Proxy Tester One Clicks Bot Manager Clicking on the respective module in the list above will take you to the appropriate page, with thorough details regarding the functionalities.
+Queues
+ Proxies 
+Sheets 
+Sniper 
+Proxy Tester One Clicks Bot Manager Clicking on the respective module in the list above will take you to the appropriate page, with thorough details regarding the functionalities.
