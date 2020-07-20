@@ -1,6 +1,6 @@
 Everything's looking good, you are about to purchase a product and boom, you are hit with a Captcha which then holds you back and renders all the effort put in useless due to not being successful in the end. One Clicks allows you to avoid these issues by generating activity on all your Emails with our algorithms that help with bad Captcha (who likes clicking on crosswalks, right?) 
 
-**Layout**
+## **Layout**
 
 ![](https://i.gyazo.com/ebcc09a6de2b65914aab93948576d7f2.png)
 
