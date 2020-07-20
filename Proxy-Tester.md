@@ -1,6 +1,6 @@
 The Proxy Tester module is useful when you want to test a group of proxies before using them for drops. We allow users to set the threshold the proxies have to meet in order to pass so we ensure flexibility as there is not a real norm of what a good and a bad proxy is. It entirely depends on the task that the proxies will be used for.
 
-**Layout**
+## **Layout**
 
 ![](https://i.gyazo.com/89c61a8cf265d13167797a8e70c2ef08.png)
 
