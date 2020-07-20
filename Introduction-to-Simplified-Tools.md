@@ -1,4 +1,4 @@
-## Welcome to the introductory page of **Simplified Tools**
+
 
 Simplified Tools is a unique and incredibly modular toolbox which allows users to run various tasks to improve the quality of life and prepare for the upcoming drops through modules like Queues, Sniper and One Clicks.
 
