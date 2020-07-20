@@ -2,13 +2,13 @@ Simplified Queues is a mainstay of the Simplified Hype community but has been re
 
 ![](https://i.gyazo.com/eb855dcf029019777cf9dcca39af7cfc.png)
 
-**Main window**
+### **Main window**
 
 The task action bar contains actions to affect all tasks in Queues. From left to right the actions are: Add ( used to add new tasks using profiles created from the profile window ), Start ( used to start all tasks at once ), Stop ( used to stop all tasks at once), Delete ( used to delete all tasks at once). 
 
 New to this version of Queues is access to Simplified Proxies. If you are eligible you will see a green connected message at the bottom right-hand corner of the screen with a Simplified Proxies logo.
 
-**Profiles**
+### **Profiles**
 
 ![](https://i.gyazo.com/9c6ef55bdb00410880f21d5eb6b80305.png)
 
@@ -18,7 +18,7 @@ To create a new one, you simply click ‘New Profile’ which will open the show
 
 
 
-**Proxies**
+### **Proxies**
 
 ![](https://i.gyazo.com/493274d45e81884938c71b6aa09df80c.png)
 
