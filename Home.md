@@ -4,7 +4,7 @@ Details about the Landing Page can be found [_**here**_](https://github.com/Simp
 
 We love feedback! Any issues and suggestions can be reported and sent in the Simplifed Hype Discord server under Simplified Tools section.
 
-We have created a Known Issues page in the wiki to let our users know that we are aware of the problems that arise and are working on fixes.
+We have created a [_**Known Issues**_](https://github.com/Simplified-Hype-LLC/SimplifiedTools-Client-Releases-win/wiki/Known-Issues) page in the wiki to let our users know that we are aware of the problems that arise and are working on fixes.
 
 The tool consists of the following modules:
 
