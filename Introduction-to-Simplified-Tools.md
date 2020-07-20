@@ -8,7 +8,6 @@ We love feedback!
 
 Any issues and suggestions can be reported and sent in the Simplifed Hype Discord server under Simplified Tools section.
 
-
 We have created a Known Issues page in the wiki to let our users know that we are aware of the problems that arise and are working on fixes.
 
 
