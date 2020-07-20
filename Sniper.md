@@ -5,19 +5,19 @@ Sniper is used to monitor Discord channels for links, Discord invites and Nitro 
 ![](https://i.gyazo.com/57f819b6c54d58f77f04128bfbb80580.png)
 
 
-**User Token**
+### **User Token**
 
 Visit this [URL](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs#how-to-get-a-user-token) for more information regarding user tokens
 
-**Channel ID**
+### **Channel ID**
 
 Visit this [URL](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs#how-to-get-a-server-id-or-a-server-channel-id) for more information regarding Channel ID. You can monitor multiple with the use of commas to separate different IDs.
 
-**Keywords**
+### **Keywords**
 
 If you suspect that multiple links will be dropped, you can use keywords that will filter out URLs that contain these specific keywords and only open those. Most of the time you do not have to use the keyword module and still see success.
 
-**Switches**
+### **Switches**
 
 The tickboxes allow you to run specific modules to ensure that overlaps do not happen. If you are going for restocks and such, you should only have link opener turned on along with Ignore Twitter Links.
 
