@@ -18,7 +18,7 @@ By clicking on the plus sign mentioned in Layout, a modal will be opened up that
 
 ### **Settings**
 
-We have created Settings so our users can fully customize their Sales tracker the way they prefer to search and where they currently stand with StockX regarding fees. Since we value our customers and respect their privacy, we understand they want to delete their server data. The option for that is there and instantly deletes data on the server related to the user who issued this.
+We have created Settings so our users can fully customize their Sheets the way they prefer to search and where they currently stand with StockX regarding fees. Since we value our customers and respect their privacy, we understand they want to delete their server data. The option for that is there and instantly deletes data on the server related to the user who issued this.
 
 Want a clean start? Do not worry, the button **Reset stats** allows you to start fresh with a 0.
 
