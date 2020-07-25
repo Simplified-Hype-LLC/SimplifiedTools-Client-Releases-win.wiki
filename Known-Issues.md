@@ -3,6 +3,7 @@ As we add new modules and our userbase expands, the chances of new bugs arising 
 # Current issues
 
 **One Clicks**: the user is stuck on initializing and cannot proceed with generating activity.
+
 **Queues**: old proxies do not get deleted and are constantly added along with the new ones
 
 
