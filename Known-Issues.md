@@ -4,10 +4,9 @@ As we add new modules and our userbase expands, the chances of new bugs arising 
 
 **One Clicks**: the user is stuck on initializing and cannot proceed with generating activity.
 
-**Queues**: old proxies do not get deleted and are constantly added along with the new ones
 
 
 
 # Resolved issues
 
-There are currently no issues that were written here that have been resolved.
+**Queues**: old proxies do not get deleted and are constantly added along with the new ones - fixed on 27/07/2020 and will be included in the next update
