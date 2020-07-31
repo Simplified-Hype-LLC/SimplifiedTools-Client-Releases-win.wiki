@@ -1,1 +1,1 @@
-### Simplified Tools | v0.0.92
+### Simplified Tools | v0.0.93
