@@ -23,7 +23,7 @@ The card represents the new values that you have received by creating a card.
 Clicking on this button will clear all the cards from the table but not delete them from existence.
 
 ## Settings
-![](https://gyazo.com/c09bb089ba4ed780cef55088ff66d37a)
+![](https://i.gyazo.com/c09bb089ba4ed780cef55088ff66d37a.png)
 
 **Privacy API key**
 
