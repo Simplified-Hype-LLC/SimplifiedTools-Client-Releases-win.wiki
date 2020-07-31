@@ -9,4 +9,4 @@ As we add new modules and our userbase expands, the chances of new bugs arising 
 
 # Resolved issues
 
-**Queues**: old proxies do not get deleted and are constantly added along with the new ones - fixed on 27/07/2020 and will be included in the next update
+**Queues**: old proxies do not get deleted and are constantly added along with the new ones - **v0.0.93**
